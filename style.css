@@ -1,0 +1,52 @@
+
+h1{
+    color: rgb(254, 252, 255);
+  
+    margin: auto;
+    text-align: center;
+}
+
+
+h2 {
+    color: rgb(247, 247, 247);
+}
+
+h3 {
+    color: rgb(247, 247, 247);
+}
+
+body li {
+    color: rgb(247, 247, 247);
+}
+
+p {
+    color: rgb(255, 255, 255);
+}
+
+body {
+    width: 80%;
+    margin-left: 25%;
+    margin-right: 25%;
+}
+
+body {
+    background-color: rgb(7, 22, 27);
+    font-family: Arial, sans-serif;
+}
+
+li{
+    margin: 25px;
+}
+
+.descricao {
+    color: rgb(217, 217, 243);
+    font-size: 20px;
+    text-align: left;
+    line-height: 1.7;
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+
+
+
